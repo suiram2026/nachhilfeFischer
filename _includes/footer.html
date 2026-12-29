@@ -3,32 +3,42 @@
   <div class="footer-above">
     <div class="container">
       <div class="row">
+        
+        <!-- Nachhilfe -->
         <div class="footer-col col-md-4">
-          <h3>{{ site.footer.location }}</h3>
+          <h3>{{ site.footer.coaching }}</h3>
           <p>
-            {% for adress in site.address %}
-            {{ adress.line }} <br>
+            {% for item in site.coaching %}
+            {{ item.line }} <br>
             {% endfor %}
           </p>
         </div>
+
+        <!-- Standort -->
         <div class="footer-col col-md-4">
-          <h3>{{ site.footer.social }}</h3>
-          <ul class="list-inline">
-            {% for network in site.social %}
-            <li>
-              <a href="{{ network.url }}" class="btn-social btn-outline"><i
-                  class="fa-brands fa-fw fa-{{ network.title }}"></i></a>
-            </li>
+          <h3>{{ site.footer.location }}</h3>
+          <p>
+            {% for item in site.location %}
+            {{ item.line }} <br>
             {% endfor %}
-          </ul>
+          </p>
         </div>
+        
+        <!-- Kontakt -->
         <div class="footer-col col-md-4">
-          <h3>{{ site.footer.credits }}</h3>
-          <p>{{ site.credits }}</p>
-        </div>
+          <h3>{{ site.footer.contact }}</h3>
+          <p>
+            <a href="mailto:{{ site.contact.email }}">
+              {{ site.contact.email }}
+            </a>
+            <br>
+            {{ site.contact.line }}
+          </p>
+
       </div>
     </div>
   </div>
+  <!-- Copyright-->
   <div class="footer-below">
     <div class="container">
       <div class="row">
