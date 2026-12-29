@@ -59,7 +59,7 @@ coaching:
  #   url: http://github.com/jekyll
 
 # Postal address (add as many lines as necessary)
-address:
+location:
   - line: 33098 Paderborn
   - line: Individuelle Nachhilfe in Mathematik und Elektrotechnik.
 contact:
