@@ -61,6 +61,7 @@ coaching:
 # Postal address (add as many lines as necessary)
 location:
   - line: 33098 Paderborn
+    url: https://www.google.com/maps/search/?api=1&query=33098%20Paderborn
 contact:
   - line: Ich freue mich auf deine Anfragen! 
           
