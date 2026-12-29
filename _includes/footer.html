@@ -7,35 +7,39 @@
         <!-- Nachhilfe -->
         <div class="footer-col col-md-4">
           <h3>{{ site.footer.coaching }}</h3>
-          <p>
+          <div class="text-left">
             {% for item in site.coaching %}
-            {{ item.line }} <br>
+              <p>{{ item.line }}</p>
             {% endfor %}
-          </p>
+          </div>
         </div>
 
         <!-- Standort -->
         <div class="footer-col col-md-4">
           <h3>{{ site.footer.location }}</h3>
-          <p>
+          <div class="text-left">
             {% for item in site.location %}
-            {{ item.line }} <br>
+              <p>{{ item.line }}</p>
             {% endfor %}
-          </p>
+          </div>
         </div>
         
         <!-- Kontakt -->
         <div class="footer-col col-md-4">
           <h3>{{ site.footer.contact }}</h3>
-          <p>
-            <a href="mailto:{{ site.email }}">
-              {{ site.email }}
-            </a>
-            <br>
+          <div class="text-left">
+
+            <p>
+              <a href="mailto:{{ site.email }}">
+                {{ site.email }}
+              </a>
+            </p>
+
             {% for item in site.contact %}
-              {{ item.line }}
+              <p>{{ item.line }}</p>
             {% endfor %}
-          </p>
+
+          </div>
         </div>
 
       </div>
