@@ -34,14 +34,17 @@ color:
 # Footer settings
 footer:
   copyright: Dr. Henry Jekyll
-  location: Ort
-  social: Links
-  credits: Credits
-
+  coaching: Nachhilfe
+  location: Standort
+  contact: Kontakt
+  #social: Links
+  #credits: Credits
+coaching:
+  - line: Ich unterstütze Schüler und Studierende dabei, mathematische und elektrotechnische Inhalte verständlich zu erlernen und sicher anzuwenden.
 # Social networks usernames (many more available: google-plus, flickr, dribbble, pinterest, instagram, tumblr, linkedin, etc.)
-social:
-  - title: kleinanzeigen
-    url: https://www.kleinanzeigen.de/s-anzeige/mathe-elektrotechnik-nachhilfe-bis-abitur-berufsschule-/3496955478-268-2158
+#social:
+  #- title: kleinanzeigen
+ #   url: https://www.kleinanzeigen.de/s-anzeige/mathe-elektrotechnik-nachhilfe-bis-abitur-berufsschule-/3496955478-268-2158
   #- title: google 
   #  url: https://maps.app.goo.gl/bLDHF7RZEiAJiZJM7
  # - title: twitter
@@ -57,11 +60,15 @@ social:
 
 # Postal address (add as many lines as necessary)
 address:
- # - line: Straße
   - line: 33098 Paderborn
+  - line: Individuelle Nachhilfe in Mathematik und Elektrotechnik.
+contact:
+  - line: E-Mail: marius-fischer30@gmx.de
+  - line: Ich freue mich auf deine Anfragen! 
+          
 
 # Credits content
-credits: 'Freelancer is a free to use, open source Bootstrap theme created by <a href="http://startbootstrap.com">Start Bootstrap</a>.'
+#credits: 'Freelancer is a free to use, open source Bootstrap theme created by <a href="http://startbootstrap.com">Start Bootstrap</a>.'
 
 # Build settings
 markdown: kramdown
